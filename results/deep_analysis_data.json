@@ -1,0 +1,358 @@
+{
+  "analysis_date": "2025-08-06T20:48:50.558123",
+  "overview": {
+    "total_user_messages": 74156,
+    "messages_with_issues": 28375,
+    "high_severity_messages": 204,
+    "unique_users": 10
+  },
+  "category_breakdown": {
+    "ERRORS_AND_DEBUGGING": {
+      "display_name": "Errors and Debugging",
+      "total_messages": 6326,
+      "subcategories": [
+        {
+          "name": "GENERAL_ERRORS",
+          "count": 3808,
+          "percentage": 60.2,
+          "high_severity": 127
+        },
+        {
+          "name": "TIMEOUT_ERRORS",
+          "count": 1676,
+          "percentage": 26.5,
+          "high_severity": 4
+        },
+        {
+          "name": "API_ERRORS",
+          "count": 583,
+          "percentage": 9.2,
+          "high_severity": 2
+        },
+        {
+          "name": "RUNTIME_ERRORS",
+          "count": 154,
+          "percentage": 2.4,
+          "high_severity": 30
+        },
+        {
+          "name": "AUTHENTICATION_ERRORS",
+          "count": 78,
+          "percentage": 1.2,
+          "high_severity": 0
+        },
+        {
+          "name": "CONFIGURATION_ERRORS",
+          "count": 27,
+          "percentage": 0.4,
+          "high_severity": 0
+        }
+      ]
+    },
+    "INTEGRATION": {
+      "display_name": "Integration Issues",
+      "total_messages": 5035,
+      "subcategories": [
+        {
+          "name": "PLATFORM_SPECIFIC",
+          "count": 1929,
+          "percentage": 38.3,
+          "high_severity": 15
+        },
+        {
+          "name": "VSCODE_INTEGRATION",
+          "count": 1332,
+          "percentage": 26.5,
+          "high_severity": 17
+        },
+        {
+          "name": "API_INTEGRATION",
+          "count": 1182,
+          "percentage": 23.5,
+          "high_severity": 8
+        },
+        {
+          "name": "TOOL_INTEGRATION",
+          "count": 437,
+          "percentage": 8.7,
+          "high_severity": 8
+        },
+        {
+          "name": "CICD_INTEGRATION",
+          "count": 155,
+          "percentage": 3.1,
+          "high_severity": 3
+        }
+      ]
+    },
+    "API_AND_AUTHENTICATION": {
+      "display_name": "API and Authentication",
+      "total_messages": 5326,
+      "subcategories": [
+        {
+          "name": "BILLING_CREDITS",
+          "count": 4077,
+          "percentage": 76.5,
+          "high_severity": 43
+        },
+        {
+          "name": "RATE_LIMITING",
+          "count": 678,
+          "percentage": 12.7,
+          "high_severity": 0
+        },
+        {
+          "name": "AUTHENTICATION_FLOW",
+          "count": 329,
+          "percentage": 6.2,
+          "high_severity": 1
+        },
+        {
+          "name": "API_KEY_MANAGEMENT",
+          "count": 242,
+          "percentage": 4.5,
+          "high_severity": 1
+        }
+      ]
+    },
+    "CONTEXT_AND_MEMORY": {
+      "display_name": "Context and Memory",
+      "total_messages": 2860,
+      "subcategories": [
+        {
+          "name": "MEMORY_MANAGEMENT",
+          "count": 2296,
+          "percentage": 80.3,
+          "high_severity": 18
+        },
+        {
+          "name": "TOKEN_LIMITS",
+          "count": 549,
+          "percentage": 19.2,
+          "high_severity": 6
+        },
+        {
+          "name": "CODEBASE_UNDERSTANDING",
+          "count": 15,
+          "percentage": 0.5,
+          "high_severity": 1
+        }
+      ]
+    },
+    "PERFORMANCE": {
+      "display_name": "Performance Issues",
+      "total_messages": 3814,
+      "subcategories": [
+        {
+          "name": "SPEED_ISSUES",
+          "count": 1611,
+          "percentage": 42.2,
+          "high_severity": 15
+        },
+        {
+          "name": "SCALABILITY",
+          "count": 1180,
+          "percentage": 30.9,
+          "high_severity": 4
+        },
+        {
+          "name": "RESOURCE_USAGE",
+          "count": 1023,
+          "percentage": 26.8,
+          "high_severity": 5
+        }
+      ]
+    },
+    "FEATURES_AND_CAPABILITIES": {
+      "display_name": "Features and Capabilities",
+      "total_messages": 10853,
+      "subcategories": [
+        {
+          "name": "LANGUAGE_SUPPORT",
+          "count": 8546,
+          "percentage": 78.7,
+          "high_severity": 48
+        },
+        {
+          "name": "FILE_HANDLING",
+          "count": 1058,
+          "percentage": 9.7,
+          "high_severity": 5
+        },
+        {
+          "name": "AI_CAPABILITIES",
+          "count": 913,
+          "percentage": 8.4,
+          "high_severity": 9
+        },
+        {
+          "name": "MISSING_FEATURES",
+          "count": 336,
+          "percentage": 3.1,
+          "high_severity": 5
+        }
+      ]
+    },
+    "INSTALLATION_AND_SETUP": {
+      "display_name": "Installation and Setup",
+      "total_messages": 2159,
+      "subcategories": [
+        {
+          "name": "DEPENDENCY_ISSUES",
+          "count": 875,
+          "percentage": 40.5,
+          "high_severity": 13
+        },
+        {
+          "name": "ENVIRONMENT_SETUP",
+          "count": 729,
+          "percentage": 33.8,
+          "high_severity": 10
+        },
+        {
+          "name": "INITIAL_CONFIG",
+          "count": 555,
+          "percentage": 25.7,
+          "high_severity": 3
+        }
+      ]
+    },
+    "DOCUMENTATION": {
+      "display_name": "Documentation",
+      "total_messages": 2111,
+      "subcategories": [
+        {
+          "name": "TUTORIAL_REQUESTS",
+          "count": 1779,
+          "percentage": 84.3,
+          "high_severity": 10
+        },
+        {
+          "name": "UNCLEAR_DOCS",
+          "count": 320,
+          "percentage": 15.2,
+          "high_severity": 1
+        },
+        {
+          "name": "MISSING_DOCS",
+          "count": 12,
+          "percentage": 0.6,
+          "high_severity": 0
+        }
+      ]
+    }
+  },
+  "user_insights": {
+    "top_contributors": [
+      {
+        "username": "_edan.",
+        "message_count": 4405,
+        "skill_level": "advanced",
+        "is_solution_provider": true
+      },
+      {
+        "username": "duckbow.",
+        "message_count": 2711,
+        "skill_level": "beginner",
+        "is_solution_provider": true
+      },
+      {
+        "username": "webhead",
+        "message_count": 2250,
+        "skill_level": "advanced",
+        "is_solution_provider": true
+      },
+      {
+        "username": "derfelix2396",
+        "message_count": 2181,
+        "skill_level": "advanced",
+        "is_solution_provider": true
+      },
+      {
+        "username": "possibilities222",
+        "message_count": 2147,
+        "skill_level": "advanced",
+        "is_solution_provider": true
+      }
+    ],
+    "skill_distribution": {
+      "advanced": 169,
+      "beginner": 181,
+      "intermediate": 131
+    },
+    "urgency_stats": {
+      "urgent_users": 614,
+      "total_urgent_messages": 5035
+    },
+    "solution_providers_count": 241
+  },
+  "opportunities": [
+    {
+      "rank": 1,
+      "title": "Enhanced VSCode AI Assistant",
+      "category": "INTEGRATION",
+      "subcategory": "VSCODE_INTEGRATION",
+      "evidence_count": 1332,
+      "high_severity_count": 17,
+      "solution": "Improved VSCode extension with better error handling and features",
+      "complexity": "Medium",
+      "score": 2.53
+    },
+    {
+      "rank": 2,
+      "title": "Dependency Resolution Assistant",
+      "category": "INSTALLATION_AND_SETUP",
+      "subcategory": "DEPENDENCY_ISSUES",
+      "evidence_count": 875,
+      "high_severity_count": 13,
+      "solution": "Automated dependency conflict resolver and manager",
+      "complexity": "High",
+      "score": 2.22
+    },
+    {
+      "rank": 3,
+      "title": "Rate Limit Optimizer",
+      "category": "API_AND_AUTHENTICATION",
+      "subcategory": "RATE_LIMITING",
+      "evidence_count": 678,
+      "high_severity_count": 0,
+      "solution": "Intelligent request queuing and optimization system",
+      "complexity": "Medium",
+      "score": 1.7
+    },
+    {
+      "rank": 4,
+      "title": "Intelligent API Error Handler",
+      "category": "ERRORS_AND_DEBUGGING",
+      "subcategory": "API_ERRORS",
+      "evidence_count": 583,
+      "high_severity_count": 2,
+      "solution": "AI-powered tool that automatically diagnoses and suggests fixes for API errors",
+      "complexity": "High",
+      "score": 1.47
+    },
+    {
+      "rank": 5,
+      "title": "Context Optimization Engine",
+      "category": "CONTEXT_AND_MEMORY",
+      "subcategory": "TOKEN_LIMITS",
+      "evidence_count": 549,
+      "high_severity_count": 6,
+      "solution": "Smart context compression and management system for LLMs",
+      "complexity": "Very High",
+      "score": 1.4
+    },
+    {
+      "rank": 6,
+      "title": "Secure API Key Vault",
+      "category": "API_AND_AUTHENTICATION",
+      "subcategory": "API_KEY_MANAGEMENT",
+      "evidence_count": 242,
+      "high_severity_count": 1,
+      "solution": "Centralized key management with rotation and monitoring",
+      "complexity": "Medium",
+      "score": 0.62
+    }
+  ],
+  "detailed_subcategories": {}
+}

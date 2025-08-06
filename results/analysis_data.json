@@ -1,0 +1,40 @@
+{
+  "analysis_date": "2025-08-06T20:22:38.704959",
+  "statistics": {
+    "total_user_messages": 74156,
+    "unique_users": 1242
+  },
+  "pain_categories": {
+    "API_AND_AUTHENTICATION": 1956,
+    "INSTALLATION_AND_SETUP": 2181,
+    "ERRORS_AND_DEBUGGING": 6353,
+    "CONTEXT_AND_MEMORY": 4457,
+    "FEATURES_AND_CAPABILITIES": 2290,
+    "PERFORMANCE": 2826,
+    "DOCUMENTATION": 3820,
+    "INTEGRATION": 7533
+  },
+  "opportunities": [
+    {
+      "rank": 1,
+      "title": "AI-Powered Error Resolution Assistant",
+      "problem": "Frequent errors and debugging difficulties (6353 messages)",
+      "evidence_count": 6353,
+      "score": 4.25
+    },
+    {
+      "rank": 2,
+      "title": "API Key Management System",
+      "problem": "Users struggle with API key management (1956 messages)",
+      "evidence_count": 1956,
+      "score": 4.0
+    },
+    {
+      "rank": 3,
+      "title": "AI Capabilities Marketplace",
+      "problem": "Missing features and capabilities (2290 messages)",
+      "evidence_count": 2290,
+      "score": 4.0
+    }
+  ]
+}
